@@ -1,0 +1,1 @@
+$query->set( 'post_type', array( 'post', 'page', 'book', 'movie', 'tv_show' ) );
